@@ -12,8 +12,26 @@ pull request from feature/player-menu into main
 edit game projrct to not ready and commit it on main
 git pull
 git log
+git checkout main
 echo Player menu started with Start Game, Settings, and Exit buttons >player-menu
 git add player-menu.txt
 git commit -m clerer_player
 git push
-
+merging on github
+git switch main
+git pull
+ls
+echo difficulty=normal >setting.txt
+git add setting =.txt
+git commit -m added_setting
+new file setting.txt with difficulty=hard on github
+git pull
+vi setting.txt
+i
+delete herd end normal write balanced
+esc
+:w
+:q
+git add setting.txt
+git commit -m conflict_fixed
+git push
