@@ -8,5 +8,12 @@ git switch -c main
 git remote add origin https://github.com/menachem-hub/pixel_quest
 git remote
 git push --set-upstream origin main
-
+pull request from feature/player-menu into main
+edit game projrct to not ready and commit it on main
+git pull
+git log
+echo Player menu started with Start Game, Settings, and Exit buttons >player-menu
+git add player-menu.txt
+git commit -m clerer_player
+git push
 
