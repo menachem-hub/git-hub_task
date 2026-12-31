@@ -1,0 +1,11 @@
+mkdir pixel_quest
+cd pixel_quest
+echo game project ready > game.txt
+git init
+git add game.txt
+git commit -m added_game.txt
+git switch -c main
+git remote add origin https://github.com/menachem-hub/pixel_quest
+git remote
+git push --set-upstream origin main
+
